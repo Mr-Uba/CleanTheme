@@ -73,20 +73,21 @@ Dark:
 | Link | #5EA9DD (94,169,221) |
 
 Mid (added after dark was found too harsh and light too bright; surfaces
-sit between the two, closer to dark in structure, tinted soft blue-grey
-at 20 percent saturation so Mid is its own color theme and not merely a
-lighter Dark; luminance levels and flattened steps are unchanged from
-the neutral version):
+sit between the two, closer to dark in structure. After live feedback
+that a neutral lighter-dark, then a soft blue-grey tint, were both
+wrong, Mid surfaces now use the hue of #1E5BCF (219 degrees) at 50
+percent saturation at the darkened lightness levels, so Mid is a navy
+blue theme; the selection background is #1E5BCF itself):
 
 | Role | Value |
 |---|---|
-| Window background | #333E4C (51,62,76), darkened after live feedback that the tinted version was too light |
-| View background | #2D3743 (45,55,67) |
-| Button background | #333F4D (51,63,77) |
-| Header background | #303B48 (48,59,72) |
+| Window background | #20365F (32,54,95) |
+| View background | #1C3054 (28,48,84) |
+| Button background | #203660 (32,54,96) |
+| Header background | #1E335A (30,51,90) |
 | Foreground normal | #F5F6F7 (245,246,247) |
 | Foreground inactive | #C3C9D1 (195,201,209) |
-| Accent / selection | #28536F (40,83,111) background, Link/Active #9BCEF2 (155,206,242) |
+| Accent / selection | #1E5BCF (30,91,207) background, Link/Active #9BCEF2 (155,206,242) |
 | Link | #9BCEF2 (155,206,242) |
 
 Mid surfaces sit at mid luminance, where saturated Breeze semantic
