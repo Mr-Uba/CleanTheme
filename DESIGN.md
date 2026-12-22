@@ -80,10 +80,10 @@ the neutral version):
 
 | Role | Value |
 |---|---|
-| Window background | #415062 (65,80,98) |
-| View background | #3A4756 (58,71,86) |
-| Button background | #425163 (66,81,99) |
-| Header background | #3E4C5C (62,76,92) |
+| Window background | #333E4C (51,62,76), darkened after live feedback that the tinted version was too light |
+| View background | #2D3743 (45,55,67) |
+| Button background | #333F4D (51,63,77) |
+| Header background | #303B48 (48,59,72) |
 | Foreground normal | #F5F6F7 (245,246,247) |
 | Foreground inactive | #C3C9D1 (195,201,209) |
 | Accent / selection | #28536F (40,83,111) background, Link/Active #9BCEF2 (155,206,242) |
