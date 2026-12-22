@@ -24,3 +24,6 @@ BorderSizeAuto=false
 
 [ksplashrc][KSplash]
 Theme=org.kde.breeze.desktop
+
+[breezerc][Style]
+ToolBarDrawItemSeparator=false

@@ -53,7 +53,7 @@ Light:
 | Window background | #EFF0F1 (239,240,241) |
 | View background | #FFFFFF (255,255,255) |
 | Button background | #F7F7F7 (247,247,247) |
-| Header background | #ECEEF0 (236,238,240), lightened after audit (Breeze #DEE0E2 failed AA for accent/semantic text) |
+| Header background | #EFF0F1 (239,240,241), same as Window after line-dimming flattening; all header text pairs still pass AA at this tone |
 | Foreground normal | #232629 (35,38,41) |
 | Foreground inactive | #707D8A (112,125,138) |
 | Accent / selection | #216FA3 (33,111,163), deepened after contrast audit |
@@ -64,9 +64,9 @@ Dark:
 | Role | Value |
 |---|---|
 | Window background | #202328 (32,35,38) |
-| View background | #141618 (20,22,24) |
-| Button background | #292C30 (41,44,48) |
-| Header background | #292C30 (41,44,48) |
+| View background | #1B1E21 (27,30,33), flattened toward Window for line dimming |
+| Button background | #26292D (38,41,45) |
+| Header background | #23262A (35,38,42) |
 | Foreground normal | #FCFCFC (252,252,252) |
 | Foreground inactive | #A1A9B1 (161,169,177) |
 | Accent / selection | #1F4E6B (31,78,107) background, #7FB8E4 (127,184,228) for links/active text on dark |
@@ -77,6 +77,19 @@ Breeze's light positive and neutral failed WCAG AA on light surfaces
 (2.87:1 and 2.83:1), so light positive became #1E7A46, neutral #B04E00,
 and negative #C0392B; dark negative became #F0735C. Visited stays
 inherited.
+
+Line dimming (after live Dolphin feedback): surface tones are flattened
+so separator lines the Breeze QStyle derives from palette steps become
+faint tonal shifts instead of visible lines. Dark View moved from
+#141618 to #1B1E21 (Window/View step now 5 levels), Header and Button
+moved down toward Window, alternate row shading steps narrowed, and the
+`[WM]` decoration backgrounds matched to the window background so the
+Tiny outer border blends in. Light mirrors this (Header equals Window
+tone, Button aligned at #F7F7F7 in both scheme files, alternate steps
+narrowed). Look-and-feel defaults also set
+`ToolBarDrawItemSeparator=false` in breezerc. Focus rectangle and
+selection outline are intentionally unchanged. All text pairs re-verified
+at WCAG AA after flattening.
 
 ## Scope
 

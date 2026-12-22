@@ -22,7 +22,7 @@ IntensityEffect=0
 
 [Colors:Button]
 BackgroundAlternate=34,69,92
-BackgroundNormal=41,44,48
+BackgroundNormal=38,41,45
 ForegroundInactive=161,169,177
 ForegroundLink=94,169,221
 ForegroundNegative=240,115,92
@@ -44,7 +44,7 @@ ForegroundVisited=155,89,182
 
 [Colors:Header]
 BackgroundAlternate=32,35,38
-BackgroundNormal=41,44,48
+BackgroundNormal=35,38,42
 ForegroundInactive=161,169,177
 ForegroundLink=94,169,221
 ForegroundNegative=240,115,92
@@ -77,7 +77,7 @@ ForegroundVisited=155,89,182
 
 [Colors:Tooltip]
 BackgroundAlternate=32,35,38
-BackgroundNormal=41,44,48
+BackgroundNormal=38,41,45
 ForegroundInactive=161,169,177
 ForegroundLink=94,169,221
 ForegroundNegative=240,115,92
@@ -87,8 +87,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:View]
-BackgroundAlternate=29,31,34
-BackgroundNormal=20,22,24
+BackgroundAlternate=30,33,36
+BackgroundNormal=27,30,33
 ForegroundInactive=161,169,177
 ForegroundLink=94,169,221
 ForegroundNegative=240,115,92
@@ -98,7 +98,7 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [Colors:Window]
-BackgroundAlternate=41,44,48
+BackgroundAlternate=36,39,43
 BackgroundNormal=32,35,38
 ForegroundInactive=161,169,177
 ForegroundLink=94,169,221
@@ -117,9 +117,9 @@ shadeSortColumn=true
 contrast=4
 
 [WM]
-activeBackground=39,44,49
+activeBackground=32,35,38
 activeBlend=252,252,252
 activeForeground=252,252,252
-inactiveBackground=32,36,40
+inactiveBackground=32,35,38
 inactiveBlend=161,169,177
 inactiveForeground=161,169,177
