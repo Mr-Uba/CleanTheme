@@ -10,7 +10,7 @@ Design spec and tokens: [DESIGN.md](DESIGN.md). Research notes:
 
 ## What you get
 
-- **CleanTheme** (light), **CleanTheme Mid** (soft mid-grey, pale pastel
+- **CleanTheme** (light), **CleanTheme Mid** (soft blue-grey, pale pastel
   semantics, for people who find Dark too harsh and Light too bright),
   and **CleanTheme Dark** color schemes for apps and the Plasma shell,
   with a calmer Fedora-blue accent.

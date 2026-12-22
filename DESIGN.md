@@ -73,14 +73,17 @@ Dark:
 | Link | #5EA9DD (94,169,221) |
 
 Mid (added after dark was found too harsh and light too bright; surfaces
-sit between the two, closer to dark in structure):
+sit between the two, closer to dark in structure, tinted soft blue-grey
+at 20 percent saturation so Mid is its own color theme and not merely a
+lighter Dark; luminance levels and flattened steps are unchanged from
+the neutral version):
 
 | Role | Value |
 |---|---|
-| Window background | #4B5158 (75,81,88) |
-| View background | #42474E (66,71,78) |
-| Button background | #4C5259 (76,82,89) |
-| Header background | #474C53 (71,76,83) |
+| Window background | #415062 (65,80,98) |
+| View background | #3A4756 (58,71,86) |
+| Button background | #425163 (66,81,99) |
+| Header background | #3E4C5C (62,76,92) |
 | Foreground normal | #F5F6F7 (245,246,247) |
 | Foreground inactive | #C3C9D1 (195,201,209) |
 | Accent / selection | #28536F (40,83,111) background, Link/Active #9BCEF2 (155,206,242) |
