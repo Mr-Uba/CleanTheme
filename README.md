@@ -51,10 +51,25 @@ rm -rf ~/.cache/plasma* && plasmashell --replace
 
 Then re-select Breeze Light / Breeze Dark in System Settings.
 
+## Accent color
+
+You do not need extra files to change the accent. Plasma's built-in
+picker applies to CleanTheme automatically: System Settings,
+Appearance, Colors, Accent color (from wallpaper, or a custom color
+of your choice). CleanTheme defines the standard accent roles
+(DecorationFocus/Hover, active foreground, selection), and the
+Breeze widget style reads its accent from those roles, so the picker
+flows through to selections, focus rings, and active items.
+
+Two limits to know. The picker changes accent elements only; it does
+not re-tint surfaces. In CleanTheme Navy the surfaces stay navy
+whatever accent is picked, and a clashing accent is possible. To
+return to the CleanTheme accent, re-apply the Global Theme.
+
 ## Layout
 
 ```
-src/color-schemes/     CleanTheme.colors, CleanThemeDark.colors
+src/color-schemes/     CleanTheme.colors, CleanThemeDark.colors, CleanThemeNavy.colors
 src/desktoptheme/      clean-light/, clean-dark/ (SVG sources, gzipped on install)
 src/look-and-feel/     org.cleantheme.{light,dark}.desktop/
 ```
