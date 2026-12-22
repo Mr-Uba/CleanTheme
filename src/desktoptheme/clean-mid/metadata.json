@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "CleanTheme contributors"
+            }
+        ],
+        "Category": "",
+        "Description": "CleanTheme Mid Plasma style by CleanTheme (derived from Breeze, LGPL)",
+        "EnabledByDefault": true,
+        "Id": "clean-mid",
+        "License": "LGPL",
+        "Name": "CleanTheme Mid",
+        "Version": "1.0",
+        "Website": "https://www.kde.org/"
+    },
+    "X-Plasma-API": "5.0"
+}

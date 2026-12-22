@@ -72,6 +72,26 @@ Dark:
 | Accent / selection | #1F4E6B (31,78,107) background, #7FB8E4 (127,184,228) for links/active text on dark |
 | Link | #5EA9DD (94,169,221) |
 
+Mid (added after dark was found too harsh and light too bright; surfaces
+sit between the two, closer to dark in structure):
+
+| Role | Value |
+|---|---|
+| Window background | #4B5158 (75,81,88) |
+| View background | #42474E (66,71,78) |
+| Button background | #4C5259 (76,82,89) |
+| Header background | #474C53 (71,76,83) |
+| Foreground normal | #F5F6F7 (245,246,247) |
+| Foreground inactive | #C3C9D1 (195,201,209) |
+| Accent / selection | #28536F (40,83,111) background, Link/Active #9BCEF2 (155,206,242) |
+| Link | #9BCEF2 (155,206,242) |
+
+Mid surfaces sit at mid luminance, where saturated Breeze semantic
+colors cannot reach AA contrast. Mid therefore uses pale pastel
+semantics (positive #8FE3B0, negative #FFB8AB, neutral #FFCF7D, visited
+#D8BEF7), verified to pass AA on every mid surface including inactive
+text. The pale palette is also what makes the variant feel mild.
+
 Semantic colors are Breeze-derived but adjusted after the Step 4 audit:
 Breeze's light positive and neutral failed WCAG AA on light surfaces
 (2.87:1 and 2.83:1), so light positive became #1E7A46, neutral #B04E00,

@@ -10,8 +10,10 @@ Design spec and tokens: [DESIGN.md](DESIGN.md). Research notes:
 
 ## What you get
 
-- **CleanTheme** (light) and **CleanTheme Dark** color schemes for apps
-  and the Plasma shell, with a calmer Fedora-blue accent.
+- **CleanTheme** (light), **CleanTheme Mid** (soft mid-grey, pale pastel
+  semantics, for people who find Dark too harsh and Light too bright),
+  and **CleanTheme Dark** color schemes for apps and the Plasma shell,
+  with a calmer Fedora-blue accent.
 - **Clean Plasma Style** desktopthemes (`clean-light`, `clean-dark`) with
   softened frame lines: the heavy edge strips on panels, dialogs, and
   tooltips are reduced to a faint hairline, and frame shadows are lighter.
@@ -31,9 +33,9 @@ instead of pretending theme files control them.
 ```
 
 Installs user-locally to `~/.local/share` (no sudo). Then choose
-**CleanTheme** or **CleanTheme Dark** under System Settings, Appearance,
-Global Theme, or set Plasma Style / Colors separately. If you change the
-Plasma Style, refresh the shell:
+**CleanTheme**, **CleanTheme Mid**, or **CleanTheme Dark** under System
+Settings, Appearance, Global Theme, or set Plasma Style / Colors
+separately. If you change the Plasma Style, refresh the shell:
 
 ```sh
 rm -rf ~/.cache/plasma* && plasmashell --replace
