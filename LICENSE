@@ -1,0 +1,16 @@
+CleanTheme
+==========
+
+CleanTheme is derived from Breeze, created by the KDE Visual Design
+Group and contributors, and is distributed under the terms of the
+GNU Lesser General Public License version 2.1 or (at your option) any
+later version (LGPL-2.0-or-later).
+
+SPDX-License-Identifier: LGPL-2.0-or-later
+
+The full license text is available at
+https://www.gnu.org/licenses/lgpl-2.1.html
+
+Original Breeze copyright holders include the authors credited in the
+source color-scheme and desktoptheme files shipped in this repository
+(see the SPDX file headers in src/color-schemes/*.colors).

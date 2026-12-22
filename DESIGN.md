@@ -1,0 +1,101 @@
+# CleanTheme design spec
+
+Clean, professional KDE Plasma themes for Fedora 45 (Plasma 6.8), built from
+Windows/Fluent design *principles* (hierarchy, tonal separation, restrained
+accent, consistent elevation) without copying Windows visuals. Derived from
+Breeze (LGPL), so this project is LGPL-2.0-or-later. Research basis:
+`docs/research-plasma6-theme.md`.
+
+## Products
+
+- `CleanTheme` (light) and `CleanThemeDark` (dark): KDE color schemes
+  (`*.colors`, complete role sets for apps + shell) plus sparse Plasma
+  desktoptheme overlays. Equal polish in both variants.
+- Look-and-feel packages setting the color scheme, desktoptheme, Breeze
+  window decoration, and `BorderSize=Tiny`, included only if the local
+  Plasma 6.8 look-and-feel defaults format confirms cleanly during the build;
+  otherwise the install script offers the same settings as an explicit,
+  optional `kwriteconfig6` step.
+- `install.sh` / `uninstall.sh`: user-local install to `~/.local/share`,
+  idempotent, no sudo. Uninstall removes only CleanTheme files.
+
+## Principles
+
+1. **Tone separates, outlines rarely do.** View, Window, and Button are
+   tonal steps. A boundary gets at most a 1px hairline, and only where tone
+   alone is not enough.
+2. **Three elevation levels only:** view < window/button < dialog/popup.
+   Depth from tonal step plus one soft shadow, never stacked borders.
+3. **One accent, everything else neutral.** A restrained Fedora blue.
+   The focus ring is the only 2px element in the system.
+4. **No thick lines.** Plasma panel/dialog frames keep their 9-slice
+   geometry and corner radii (the center slice is also 0.85 opacity, so
+   slice thickness is not a tonal band; shrinking corners 6x6 to 2x2 would
+   square off dialogs). The visible heavy line is the 1-unit edge-strip
+   paths (0.85 opacity on panel bottom/left/right in Breeze) plus the
+   shadow gradients, so CleanTheme softens strip opacity to 0.35 and
+   shadow groups to 0.6. Qt app frames (Breeze QStyle) and KWin window
+   borders are separate systems; the theme sets KWin `BorderSize=Tiny`
+   and does not pretend desktoptheme SVGs control them.
+5. **Inherit, do not reinvent.** Breeze corner radii, spacing metrics, and
+   typography are inherited in v1. No pill shapes, no Fluent surfaces.
+
+## Tokens (targets, verified by contrast audit in Step 4)
+
+Normal-text foreground/background pairs must reach WCAG AA contrast
+(4.5:1) in both variants; inactive/disabled text is exempt by design but
+must stay legible at 3:1.
+
+Light:
+
+| Role | Value |
+|---|---|
+| Window background | #EFF0F1 (239,240,241) |
+| View background | #FFFFFF (255,255,255) |
+| Button background | #F7F7F7 (247,247,247) |
+| Header background | #ECEEF0 (236,238,240), lightened after audit (Breeze #DEE0E2 failed AA for accent/semantic text) |
+| Foreground normal | #232629 (35,38,41) |
+| Foreground inactive | #707D8A (112,125,138) |
+| Accent / selection | #216FA3 (33,111,163), deepened after contrast audit |
+| Link | #1E66A1 (30,102,161) |
+
+Dark:
+
+| Role | Value |
+|---|---|
+| Window background | #202328 (32,35,38) |
+| View background | #141618 (20,22,24) |
+| Button background | #292C30 (41,44,48) |
+| Header background | #292C30 (41,44,48) |
+| Foreground normal | #FCFCFC (252,252,252) |
+| Foreground inactive | #A1A9B1 (161,169,177) |
+| Accent / selection | #1F4E6B (31,78,107) background, #7FB8E4 (127,184,228) for links/active text on dark |
+| Link | #5EA9DD (94,169,221) |
+
+Semantic colors are Breeze-derived but adjusted after the Step 4 audit:
+Breeze's light positive and neutral failed WCAG AA on light surfaces
+(2.87:1 and 2.83:1), so light positive became #1E7A46, neutral #B04E00,
+and negative #C0392B; dark negative became #F0735C. Visited stays
+inherited.
+
+## Scope
+
+In v1: `*.colors` schemes, desktoptheme `metadata.json`/`plasmarc`/`colors`,
+thinned `widgets/panel-background` and `dialogs/background` SVG frames,
+look-and-feel defaults if clean, install/uninstall scripts, README.
+
+Out of scope: Aurorae window decoration, GTK theme fork, icon theme,
+Kvantum style, fonts, SDDM/Plymouth. Each is a possible later package,
+not a v1 deliverable.
+
+## Risks and open questions
+
+- `kpackagetool6 -i` may require `KPackageStructure: Plasma/Theme` even
+  though shipped metadata omits it. Build includes the key only if local
+  validation shows it is needed; install script falls back to plain copies.
+- `solid/` vs `translucent/` selector behaviour on 6.8.4 is unverified;
+  frame overrides are placed to match the Breeze `default` layout and
+  verified by install test, not assumed.
+- Whether `BorderSize=Tiny` passes through look-and-feel defaults is
+  unverified (research open question). If it does not, the install script
+  sets it directly and the README says so.

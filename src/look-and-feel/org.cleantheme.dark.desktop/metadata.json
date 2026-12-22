@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "CleanTheme contributors"
+            }
+        ],
+        "Category": "",
+        "Description": "CleanTheme Dark global theme by CleanTheme (derived from Breeze, LGPL)",
+        "Id": "org.cleantheme.dark.desktop",
+        "License": "LGPL",
+        "Name": "CleanTheme Dark",
+        "Version": "1.0",
+        "Website": "https://www.kde.org/"
+    }
+}
