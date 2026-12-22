@@ -10,11 +10,13 @@ Design spec and tokens: [DESIGN.md](DESIGN.md). Research notes:
 
 ## What you get
 
-- **CleanTheme** (light), **CleanTheme Mid** (soft blue-grey, pale pastel
-  semantics, for people who find Dark too harsh and Light too bright),
+- **CleanTheme** (light), **CleanTheme Navy** (navy blue based on
+  #1E5BCF, pale pastel semantics, for people who find Dark too harsh
+  and Light too bright),
   and **CleanTheme Dark** color schemes for apps and the Plasma shell,
   with a calmer Fedora-blue accent.
-- **Clean Plasma Style** desktopthemes (`clean-light`, `clean-dark`) with
+- **Clean Plasma Style** desktopthemes (`clean-light`, `clean-navy`,
+  `clean-dark`) with
   softened frame lines: the heavy edge strips on panels, dialogs, and
   tooltips are reduced to a faint hairline, and frame shadows are lighter.
   Corner radii and spacing are inherited from Breeze.
@@ -33,7 +35,7 @@ instead of pretending theme files control them.
 ```
 
 Installs user-locally to `~/.local/share` (no sudo). Then choose
-**CleanTheme**, **CleanTheme Mid**, or **CleanTheme Dark** under System
+**CleanTheme**, **CleanTheme Navy**, or **CleanTheme Dark** under System
 Settings, Appearance, Global Theme, or set Plasma Style / Colors
 separately. If you change the Plasma Style, refresh the shell:
 

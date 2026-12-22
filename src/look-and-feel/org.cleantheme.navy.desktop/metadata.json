@@ -7,10 +7,10 @@
             }
         ],
         "Category": "",
-        "Description": "CleanTheme Mid global theme by CleanTheme (derived from Breeze, LGPL)",
-        "Id": "org.cleantheme.mid.desktop",
+        "Description": "CleanTheme Navy global theme by CleanTheme (derived from Breeze, LGPL)",
+        "Id": "org.cleantheme.navy.desktop",
         "License": "LGPL",
-        "Name": "CleanTheme Mid",
+        "Name": "CleanTheme Navy",
         "Version": "1.0",
         "Website": "https://www.kde.org/"
     }

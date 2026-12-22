@@ -6,11 +6,11 @@
             }
         ],
         "Category": "",
-        "Description": "CleanTheme Mid Plasma style by CleanTheme (derived from Breeze, LGPL)",
+        "Description": "CleanTheme Navy Plasma style by CleanTheme (derived from Breeze, LGPL)",
         "EnabledByDefault": true,
-        "Id": "clean-mid",
+        "Id": "clean-navy",
         "License": "LGPL",
-        "Name": "CleanTheme Mid",
+        "Name": "CleanTheme Navy",
         "Version": "1.0",
         "Website": "https://www.kde.org/"
     },

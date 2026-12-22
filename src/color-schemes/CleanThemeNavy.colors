@@ -1,4 +1,4 @@
-# CleanTheme Mid: derived from CleanTheme Dark (itself derived
+# CleanTheme Navy: derived from CleanTheme Dark (itself derived
 # from Breeze by the KDE Visual Design Group) with modifications.
 # SPDX-License-Identifier: LGPL-2.0-or-later
 # CleanTheme: derived from Breeze (KDE Visual Design Group) with modifications.
@@ -138,8 +138,8 @@ ForegroundPositive=143,227,176
 ForegroundVisited=216,190,247
 
 [General]
-ColorScheme=CleanThemeMid
-Name=CleanTheme Mid
+ColorScheme=CleanThemeNavy
+Name=CleanTheme Navy
 shadeSortColumn=true
 
 [KDE]

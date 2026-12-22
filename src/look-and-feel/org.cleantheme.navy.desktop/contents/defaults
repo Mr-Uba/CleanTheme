@@ -2,13 +2,13 @@
 widgetStyle=Breeze
 
 [kdeglobals][General]
-ColorScheme=CleanThemeMid
+ColorScheme=CleanThemeNavy
 
 [kdeglobals][Icons]
 Theme=breeze-dark
 
 [plasmarc][Theme]
-name=clean-mid
+name=clean-navy
 
 [Wallpaper]
 Image=Next

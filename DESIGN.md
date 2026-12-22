@@ -72,11 +72,11 @@ Dark:
 | Accent / selection | #1F4E6B (31,78,107) background, #7FB8E4 (127,184,228) for links/active text on dark |
 | Link | #5EA9DD (94,169,221) |
 
-Mid (added after dark was found too harsh and light too bright; surfaces
+Navy (added after dark was found too harsh and light too bright; surfaces
 sit between the two, closer to dark in structure. After live feedback
 that a neutral lighter-dark, then a soft blue-grey tint, were both
-wrong, Mid surfaces now use the hue of #1E5BCF (219 degrees) at 50
-percent saturation at the darkened lightness levels, so Mid is a navy
+wrong, Navy surfaces now use the hue of #1E5BCF (219 degrees) at 50
+percent saturation at the darkened lightness levels, so Navy is a navy
 blue theme; the selection background is #1E5BCF itself):
 
 | Role | Value |
@@ -90,10 +90,10 @@ blue theme; the selection background is #1E5BCF itself):
 | Accent / selection | #1E5BCF (30,91,207) background, Link/Active #9BCEF2 (155,206,242) |
 | Link | #9BCEF2 (155,206,242) |
 
-Mid surfaces sit at mid luminance, where saturated Breeze semantic
-colors cannot reach AA contrast. Mid therefore uses pale pastel
+Navy surfaces sit at mid luminance, where saturated Breeze semantic
+colors cannot reach AA contrast. Navy therefore uses pale pastel
 semantics (positive #8FE3B0, negative #FFB8AB, neutral #FFCF7D, visited
-#D8BEF7), verified to pass AA on every mid surface including inactive
+#D8BEF7), verified to pass AA on every Navy surface including inactive
 text. The pale palette is also what makes the variant feel mild.
 
 Semantic colors are Breeze-derived but adjusted after the Step 4 audit:
