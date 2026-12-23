@@ -55,7 +55,7 @@ Light:
 | Button background | #F7F7F7 (247,247,247) |
 | Header background | #EFF0F1 (239,240,241), same as Window after line-dimming flattening; all header text pairs still pass AA at this tone |
 | Foreground normal | #232629 (35,38,41) |
-| Foreground inactive | #707D8A (112,125,138) |
+| Foreground inactive | #5F6B78 (95,107,120), darkened so inactive text passes AA |
 | Accent / selection | #216FA3 (33,111,163), deepened after contrast audit |
 | Link | #1E66A1 (30,102,161) |
 
@@ -96,11 +96,14 @@ semantics (positive #8FE3B0, negative #FFB8AB, neutral #FFCF7D, visited
 #D8BEF7), verified to pass AA on every Navy surface including inactive
 text. The pale palette is also what makes the variant feel mild.
 
-Semantic colors are Breeze-derived but adjusted after the Step 4 audit:
-Breeze's light positive and neutral failed WCAG AA on light surfaces
-(2.87:1 and 2.83:1), so light positive became #1E7A46, neutral #B04E00,
-and negative #C0392B; dark negative became #F0735C. Visited stays
-inherited.
+Semantic colors are Breeze-derived but adjusted after audits, enforced
+by `tools/validate.py` in CI: light positive #1E7A46, neutral #B04E00,
+negative #C0392B (Breeze originals failed AA on light surfaces); dark
+negative #F0735C; light visited darkened to #743AB8 and dark visited
+lightened to #D8BEF7 (Breeze visited failed AA in both); light inactive
+darkened to #5F6B78. Selection-section semantics use pale tints in all
+variants, since Breeze's dark-on-blue selection colors fail against
+the deepened accent backgrounds.
 
 Line dimming (after live Dolphin feedback): surface tones are flattened
 so separator lines the Breeze QStyle derives from palette steps become
